@@ -1,0 +1,40 @@
+
+# --- personal & AI-assistant files (added 2026-12-05) ---
+# secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.session
+*.session-journal
+credentials*.json
+secrets*.json
+service-account*.json
+.netrc
+# Claude Code / AI assistants
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+graphify-out/
+AGENTS.md
+.agents/
+GEMINI.md
+.gemini/
+.codex/
+.cursor/
+.aider*
+.roo/
+.rooignore
+.roomodes
+skills-lock.json
+# local editor / OS / env
+.vscode/
+.idea/
+.DS_Store
+venv/
+.venv/
+*.log
