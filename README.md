@@ -45,9 +45,9 @@ ml-materials/
 
 ## Modules
 
-### 01 — Tiny Language Model (`01_tiny_language_model/`)
+### 01 - Tiny Language Model (`01_tiny_language_model/`)
 
-A minimal transformer-style language model built **entirely from NumPy** — no deep learning frameworks.
+A minimal transformer-style language model built **entirely from NumPy** - no deep learning frameworks.
 
 Covers:
 - Tokenisation and vocabulary construction
@@ -60,7 +60,7 @@ Covers:
 
 ---
 
-### 02 — PCA (`02_pca/`)
+### 02 - PCA (`02_pca/`)
 
 Principal Component Analysis implemented **from scratch**, then verified with scikit-learn.
 
@@ -75,7 +75,7 @@ Covers:
 
 ---
 
-### 03 — Supervised Classification (`03_supervised_classification/`)
+### 03 - Supervised Classification (`03_supervised_classification/`)
 
 Two classifiers trained to distinguish **FCC / BCC / HCP** crystal structures.
 
@@ -84,18 +84,18 @@ Two classifiers trained to distinguish **FCC / BCC / HCP** crystal structures.
 | Logistic Regression | Linear | Coefficients per feature |
 | Decision Tree | Non-linear | IF-THEN rules |
 
-**Features:** Steinhardt bond-orientational order parameters (q2–q8).  
+**Features:** Steinhardt bond-orientational order parameters (q2-q8).  
 **Evaluation:** accuracy, cross-validation, confusion matrix.
 
 ---
 
-### 04 — Neural Network (`04_neural_network/`)
+### 04 - Neural Network (`04_neural_network/`)
 
 A feedforward MLP (Keras / TensorFlow) for crystal structure classification.
 
 Architecture:
 ```
-Input → Dense(64, ReLU) → Dense(32, ReLU) → Dense(3, Softmax)
+Input -> Dense(64, ReLU) -> Dense(32, ReLU) -> Dense(3, Softmax)
 ```
 
 Covers:
@@ -104,13 +104,13 @@ Covers:
 - Adam optimiser, categorical cross-entropy
 - Confusion matrix
 
-Also includes a **theoretical overview of Active Learning** — a strategy for reducing labelling cost by querying only the most uncertain samples.
+Also includes a **theoretical overview of Active Learning** - a strategy for reducing labelling cost by querying only the most uncertain samples.
 
 ---
 
-### 05 — K-Means Clustering (`05_unsupervised_clustering/`)
+### 05 - K-Means Clustering (`05_unsupervised_clustering/`)
 
-Unsupervised clustering applied to crystal structure data — **no labels used during training**.
+Unsupervised clustering applied to crystal structure data - **no labels used during training**.
 
 Covers:
 - K-Means with k-means++ initialisation
@@ -161,23 +161,23 @@ Place `structure_data.csv` and `synthetic_pca_data.csv` in the `data/` directory
 Each module is a standalone script. Run from its own directory:
 
 ```bash
-# Module 1 — Tiny LM (no external data needed)
+# Module 1 - Tiny LM (no external data needed)
 cd 01_tiny_language_model
 python tiny_lm.py
 
-# Module 2 — PCA
+# Module 2 - PCA
 cd 02_pca
 python pca.py
 
-# Module 3 — Supervised classification
+# Module 3 - Supervised classification
 cd 03_supervised_classification
 python classification.py
 
-# Module 4 — Neural network (requires TensorFlow)
+# Module 4 - Neural network (requires TensorFlow)
 cd 04_neural_network
 python neural_network.py
 
-# Module 5 — K-Means clustering
+# Module 5 - K-Means clustering
 cd 05_unsupervised_clustering
 python kmeans_clustering.py
 ```
